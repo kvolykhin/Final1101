@@ -1,0 +1,14 @@
+D:\Final1101\src\ReadCity.DataAccess\bin\Debug\net8.0\ReadCity.DataAccess.deps.json
+D:\Final1101\src\ReadCity.DataAccess\bin\Debug\net8.0\ReadCity.DataAccess.dll
+D:\Final1101\src\ReadCity.DataAccess\bin\Debug\net8.0\ReadCity.DataAccess.pdb
+D:\Final1101\src\ReadCity.DataAccess\bin\Debug\net8.0\ReadCity.DataAccess.xml
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.csproj.AssemblyReference.cache
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.AssemblyInfoInputs.cache
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.AssemblyInfo.cs
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.csproj.CoreCompileInputs.cache
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.dll
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\refint\ReadCity.DataAccess.dll
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.xml
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ReadCity.DataAccess.pdb
+D:\Final1101\src\ReadCity.DataAccess\obj\Debug\net8.0\ref\ReadCity.DataAccess.dll
